@@ -1,0 +1,1018 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,intial-scale=1.0">
+        <title>MOVIE VAULT</title>
+        
+        <style>
+            
+            body{
+                background:linear-gradient(145deg,#000000,#1a1a1a,#e50914)
+            }
+            .nav{
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+                background-color: black;
+                padding:15px 30px
+
+            }
+            div h2{
+                color:red;
+                padding-left: 20px;
+                display: flex;
+                justify-content:left;
+                font-weight: bold;
+            }
+            .navbars{
+            
+                top: 0;
+                font-size: 20px;
+                display: flex;
+                gap:20px;
+                justify-content:space-between;
+                
+
+            }
+            .icons{
+                display: flex;
+                gap:30px; 
+                font-size: 40px;
+                
+            }
+            .nav a{
+                text-decoration: none;
+                color:white
+            }
+            .hero{
+                height:90vh;
+                background-image:url( endgame.jpg);
+                background-size: cover;
+                background-position: center;
+                display: flex;
+                align-items:center;
+                padding-left: 80px;
+                color:white;
+            }
+            .hero-con {
+                max-width: 600px;
+            }
+            .hero-con h1 {
+                font-size:60px;
+                margin-bottom: 20px;
+            }
+            .hero-con{
+                font-size:20px;
+                margin-bottom:30px;
+                line-height:1.6;
+            }
+            .watch,.trai{
+                padding:12px 15px;
+                border:none;
+                border-radius:5px;
+                font: size 18px;
+                margin-right:15px
+            }
+            .watch{
+                background: red;
+                color:white;
+               
+                
+            }
+            .trai{
+                background: white;
+                color:black;
+            }
+            .trending{
+                background-color: black;
+                color:white;
+                padding:40px;
+            }
+            .trend h2{
+                margin-bottom: 20px;
+                font-size: 35px;
+                    border-left:5px solid red;
+                    padding-left:10px;
+            }
+            .movie{
+                display: flex;
+                gap:20px;
+                
+            }
+            .card{
+                position: relative;
+                
+            }
+            .card img{
+                width: 220px;
+                height:320px;
+                border-radius:10px;
+            }
+             .card img:hover{
+                transform: scale(1.05);
+             }
+            .rate{
+                position: absolute;
+                top:10px;
+                right:10px;
+                background: gold;
+                
+                padding:5px 10px;
+                font-weight: bold;
+                border-radius: 5px;
+            }
+          .popular{
+            padding: 40px;
+            color:white
+          }
+
+          .popular h2{
+            font-size: 35px;
+            margin-bottom:20px;
+              border-left:5px solid red;
+            padding-left:10px;
+          }
+          .popular-grid{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:20px
+          }
+          .card1{
+            text-align: center;
+          }
+          .card1 img{
+            width:220px;
+            height:320px;
+            border-radius:10px;
+          }
+          .card1 img:hover{
+            transform:scale(1.05);
+          }
+          .card1 h3{
+            margin-top:10px;
+            
+          }
+          .card1{
+            color:lightgrey;
+          }
+          .top-rate{
+            padding: 40px;
+            color:white;
+          }
+          .top-rate h2{
+            font-size:35px;
+            margin-bottom:20px;  
+              border-left:5px solid red;
+            padding-left:10px;         
+          }
+          .top{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+
+          }
+          .card2{
+                   text-align: center;
+
+          }
+          .card2 img{
+            width:220px;
+            height:320px;
+            border-radius: 10px;
+            
+          }
+          .card2:hover{
+            transform: scale(1.05);
+          }
+          .card2 p{
+            color:gold;
+            font-weight: bold;
+          }
+          .lr{
+            padding: 30px;
+            color:white;
+            
+            
+          }
+          .lr h2{
+            font-size:35px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left:10px;
+          }
+          .lc{
+            display:grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:20px
+          }
+          .card3{
+            text-align: center;
+          }
+          .card3 img{
+            width:220px;
+            height:320px;
+            border-radius: 10px;
+            position: relative;
+           }
+           .card3 .tag{
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: red;
+            color:white;
+            padding:3px 8px;
+            font-size: 12px;
+            border-radius: 5px;
+           }
+          .card3:hover{
+            transform: scale(1.05);
+          }  
+          .card3 .title{
+            margin:8px 0;
+            font-size:16px;
+          }
+          .cs{
+            padding: 30px;
+            color:white;
+          }
+          .cs h2{
+            font-size:28px;
+            margin-bottom: 20px;
+            border-left: 5px solid red;
+            padding-left:10px;
+
+          }
+          .cg{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:15px;
+          }
+          .card4{
+            background: #1c1c1c;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            font-size: 16px;
+            border:1px solid transparent;
+          }
+          .card4:hover{
+            background: red;
+            transform: scale(1.05);
+            border-color: white;
+          }
+          .cw{
+            padding: 30px;
+            color: white;
+          }
+          .cw h2{
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+          }
+          .cws{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+          }
+          .c5{
+            background: #1c1c1c;
+            border-radius: 10px;
+            text-align: center;
+            padding-bottom: 10px;
+          }
+          .c5 img{
+            width:100%;
+            height:250px
+          }
+          .pb{
+            width:90%;
+            height:5px;
+            background: #333;
+            margin: 8px auto;
+            border-radius: 5px;
+          }
+          .p{
+            height:100%;
+            background: red;
+          }
+          .c5 p{
+            font-size:14px;
+            margin-top:5px;
+          }
+          .c5:hover{
+            transform: scale(1.05);
+          }
+          .rc{
+            padding: 30px;
+            color:white
+          }
+          .rc h2{
+             font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+          }
+          .rcf{
+             display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+          }
+          .c6{
+            
+            text-align: center;
+            border-radius: 10px;
+             
+          }
+          .c6 img{
+             width:220px;
+            height:320px;
+            border-radius:10px;
+          }
+          .c6 p{
+            font-size:14px;
+            margin:8px 0 4px;
+          }
+          .c6:hover{
+            transform: scale(1.05);
+          }
+          .tv{
+            padding: 30px;
+            color:white;
+          }
+          .tv h2{
+             font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+          }
+          .tvg{
+             display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+          }
+          .c7{
+          
+            border-radius: 10px;
+            text-align: center;
+          
+          }
+          .c7 img{
+            width:220px;
+            height:320px;
+            border-radius: 10px;
+          }
+           .c7 p{
+            font-size:14px;
+            margin:8px 0 4px;
+          }
+          .c7:hover{
+            transform: scale(1.05);
+          }
+          .uc{
+            padding:30px;
+            color:white;
+          }
+         .uc h2{
+             font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+            color:black;
+         }
+         .ucg{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+
+         }
+         .c8{
+            text-align:center;
+            border-radius: 10px;
+            background-color: #1c1c1c;
+            padding-bottom: 15px;
+
+         }
+         .c8 img{
+            width:100%;
+            height:250px;
+         }
+         .c8 h3{
+                  margin:10px 0 5px;
+
+         }
+         .r{
+            font- size: 14px;
+            color:#ccc;
+
+
+         }
+
+         .cd{
+            margin:10px auto;
+            background:red;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size:14px;
+            width:fit-content;
+         }
+         .btn{
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: white;
+            color: black;
+            border-radius:5px;
+
+         }
+         .btn:hover{
+            background: red;
+            color:white;
+            transform: scale(1.05);
+         }
+         .c8:hover{
+            transform: scale(1.05);
+         }
+         .cc{
+            padding: 30px;
+            color: white;
+         }
+         .cc h2{
+               font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+            color:black;
+         }
+         .ccg{
+             display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+         }
+         .c9{
+            background: black;
+             text-align: center;
+            border-radius: 10px;
+         }
+         .c9 img{
+            width:120px;
+            height:120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border:3px solid red;
+         }
+         .c9 p{
+            margin-top:10px;
+            font-size:14px
+         }
+         .c9 span{
+            font-size: 12px;
+            color:#aaa;
+
+         }
+         .c9:hover{
+            transform: scale(1.05);
+         }
+         .sp{
+            padding: 30px;
+            color: white;
+            text-align: center;
+         }
+         .sp h2{
+             font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+            color:black;
+         }
+         .pg{
+             display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+
+         }
+         .pc{
+             text-align:center;
+            border-radius: 10px;
+            background:black;
+         }
+         .pc h3{
+            margin-bottom: 10px;
+         }
+         .price{
+            font-size:22px;
+            color: gold;
+            margin-bottom: 15xp;
+         }
+         .pc ul{
+            list-style: none;
+            padding: 0;
+         }
+         .pc ul li{
+            margin:8px 0;
+            font-size:14px;
+         }
+         .pc button{
+            margin-top:15px;
+            padding: 10px 15px;
+            border:none;
+            background: red;
+            color:white;
+            border-radius: 5px;
+         }
+         .pc button:hover{
+            background: darkred;
+         }
+         .p{
+            border:2px solid gold;
+            transform: scale(1.05);
+         }
+         .pc:hover{
+            transform: scale(1.05);
+         }
+         .tt{
+            padding: 30px;
+            color: white;
+            text-align: center;
+         }
+         .tt h2{
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-left:5px solid red;
+            padding-left: 10px;
+            color:black;
+            text-align: center;
+         }
+         .ttc{
+            display:grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:30px;
+         }
+         .tc{
+            width: 200px;
+            background:black;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            border: 2px solid red;
+
+         }
+         .tc:hover{
+            transform: scale(1.05);
+         }
+         .tc img{
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border:3px solid red;
+            
+
+         }
+         .tc p{
+            font-size: 13px;
+            color:white;
+         }
+         .footer{
+            background: black;
+            color: white;
+            padding: 50px 10%;
+            margin-top: 50px;
+         }
+         .fc{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+            gap:30px;
+         }
+         .fl h2{
+            color:rgb(239, 19, 19);
+            margin-bottom: 10px;
+         }
+         .fl  p{
+                    color: white;
+                    line-height: 1.6;
+         }
+         .fcl h3,
+         .fcs h3{
+            margin-bottom: 15px;
+         }
+         .fcl ul{
+            list-style: none;
+         }
+         .fcl ul li{
+            margin-bottom: 10px;
+         }
+         .fcl ul li a{
+            text-decoration: none;
+            color: white;
+         }
+         .fcl-links ul li a:hover{
+            color:red;
+                 }
+        .sc{
+             display:flex;
+         }
+         .sc a{
+            font-size: 24px;
+            text-decoration: none;
+         }
+         .sc a:hover{
+            transform: scale(1.2);
+         }
+         .fb{
+            text-align: center;
+            border: 1px solid rgb(23, 23, 23);
+            margin-top: 30px;
+            padding-top: 20px;
+            color:rgb(86, 85, 85);
+         }
+
+        </style>
+    </head>
+    <body>
+        <div class="nav">
+            <h2>Movie Vault</h2>
+            <div class="navbars">
+                <a href="#">Home</a>
+                <a href="#">Movies</a>
+                <a href="#">TV Shows</a>
+                <a href="#">My List</a>
+            </div>
+            <div clas="icons">
+                 <span> 🔍</span>
+                 <span>😊</span>
+            </div>
+        </div>
+        <div class="hero">
+            <div class="hero-con">
+                <h1>Avengers Endgame</h1>
+                <p>Avengers assemble</p>
+                <p>The epic conclusion to the epic  infiinity saga.
+                    Earth's mightiest heroes assemble for one battle
+                </p>
+                <button class="watch">▶️ Watch</button>
+                <button class="trai">🎬 Trailer</button>
+            </div>
+        </div>
+        <div class="trend">
+            <h2>Trending Movies</h2>
+            <div class="movie">
+                <div class="card">
+                    <img src="o.jpg">
+                    <div class="rate">8.9</div>
+                </div>
+                 <div class="card">
+                    <img src="i1.jpg">
+                    <div class="rate">8.2</div>
+                </div>
+                 <div class="card">
+                    <img src="T1.jpg">
+                    <div class="rate">7.9</div>
+                </div>
+                 <div class="card">
+                    <img src="e1.jpg">
+                    <div class="rate">8.5</div>
+                </div>
+            </div>
+        </div>
+        <div class="popular">
+            <h2>Popular Movies</h2>
+        <div class="popular-grid">
+            <div class="card1">
+                <img src="J1.jpg" ALT="">
+                <h3>Joker</h3>
+                <p>2019</p>
+            </div>
+            <div class="card1">
+                <img src="a.jpg" alt="">
+                <h3>Aqua Man</h3>
+                <P>2018</P>
+            </div>
+            <div class="card1">
+                <img src="b.jpg" alt="">
+                <h3>The Dark Knight</h3>
+                <p>2008</p>
+            </div>
+            <div class="card1">
+                <img src="s1.jpg" alt="">
+                <h3>Super Man II</h3>
+                <p>2003</p>
+            </div>
+            </div>
+        </div>
+        <div class="top-rate">
+            <h2>Top Rated Movies</h2>
+            <div class="top">
+                <div class="card2">
+                    <img src="dp.jpg" alt="">
+                    <h3>Oppenheimer</h3>
+                    <p>IMDB ⭐ 8.9</p>
+                </div>
+                 <div class="card2">
+                    <img src="dp.jpg" alt="">
+                    <h3>Interstelear</h3>
+                    <p>IMDB ⭐ 8.2</p>
+                </div>
+                 <div class="card2">
+                    <img src="dp.jpg" alt="">
+                    <h3>Titanic</h3>
+                    <p>IMDB ⭐ 7.9</p>
+                </div>
+                 <div class="card2">
+                    <img src="dp.jpg" alt="">
+                    <h3>Avengers:infinity war</h3>
+                    <p>IMDB ⭐ 8.5</p>
+                </div>
+            </div>
+        </div>
+        <div class="lr">
+            <h2>Latest Releases</h2>
+            <div class="lc">
+                <div class="card3">
+                    <img src="1.jpg" alt="">
+                    <h3 class="title">PUSHPA 2</h3>
+                    <span class="tag">NEW</span>
+                </div>
+                <div class="card3">
+                    <img src="1.jpg" alt="">
+                    <h3 class="title">DEVARA</h3>
+                    <span class="tag">NEW</span>
+                </div><div class="card3">
+                    <img src="1.jpg" alt="">
+                    <h3 class="title">SALAAR</h3>
+                    <span class="tag">NEW</span>
+                </div><div class="card3">
+                    <img src="1.jpg" alt="">
+                    <h3 class="title"> RAJASAAB</h3>
+                    <span class="tag">NEW</span>
+                </div>
+            </div>
+        </div>
+        <div class="cs">
+                <h2>Movie Categories</h2>
+                <div class="cg">
+                    <div class="card4">🔥 Action</div>
+                    <div class="card4">😂 Comedy</div>
+                    <div class="card4">❤️ Romance</div>
+                    <div class="card4">👻 Horror</div>
+                     <div class="card4">🚀 Sci-Fi</div>
+                      <div class="card4">🔪 Thriller</div>
+                       <div class="card4">🎭 Drama</div> 
+                        <div class="card4"> 🏔️ Adventure</div>
+                </div>
+
+            </div>
+        </div>
+        <div class="cw">
+            <h2>▶️ Continue Watching</h2>
+            <div class="cws">
+                <div class="c5">
+                    <img src="" alt="">
+                    <div class="pb">
+                        <div class="p" style="width:70%"></div>
+                    </div>
+                    <p>Avengers:Endgame</p>
+                </div>
+                 <div class="c5">
+                    <img src="" alt="">
+                    <div class="pb">
+                        <div class="p" style="width:40%"></div>
+                    </div>
+                    <p>Thor 1</p>
+                </div>
+                 <div class="c5">
+                    <img src="" alt="">
+                    <div class="pb">
+                        <div class="p" style="width:90%"></div>
+                    </div>
+                    <p>Game Changer</p>
+                </div>
+                 <div class="c5">
+                    <img src="" alt="">
+                    <div class="pb">
+                        <div class="p" style="width:60%"></div>
+                    </div>
+                    <p>RRR</p>
+                </div>
+            </div>
+        </div>
+        <div class="rc">
+            <h2>🎯 Recommended For YOu</h2>
+            <div class="rcf">
+                <div class="c6">
+                    <img src="" alt="">
+                    <p>Jawan</p>
+                    
+                </div>
+                 <div class="c6">
+                    <img src="" alt="">
+                    <p>Kalki:2998 AD</p>
+                    
+                </div> <div class="c6">
+                    <img src="" alt="">
+                    <p>Leo</p>
+                    
+                </div> <div class="c6">
+                    <img src="" alt="">
+                    <p>Devara</p>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="tv">
+            <h2>📺 TV Shows</h2>
+            <div class="tvg">
+                <div class="c7">
+                    <img src="">
+                    <p>Game Of Thrones</p>
+                    <p>5 Seasons</p>
+                </div>
+                <div class="c7">
+                    <img src="">
+                    <p>Wednesday</p>
+                         <p>2 Seasons</p>
+                </div>
+                <div class="c7">
+                    <img src="">
+                    <p>Stranger Things</p>
+                         <p>5 Seasons</p>
+                </div>
+                <div class="c7">
+                    <img src="">
+                    <p>Money Heist</p>
+                         <p>5 Seasons</p>
+                </div>
+            </div>
+        </div>
+         <div class="uc">
+            <h2> ⌛ Upcoming Movies</h2>
+            <div class="ucg">
+                <div class="c8">
+                    <img src="">
+                    <h3>Paradise</h3>
+                    <P class="r">📅 30-8-2026</P>
+                    <div class="cd">⌛ 120 days</div>
+                    <button class="btn">Watch Trailer</button>
+                </div>
+                 <div class="c8">
+                    <img src="">
+                    <h3>Spirit</h3>
+                    <P class="r">📅 2027</P>
+                    <div class="cd">⌛ Coming soon</div>
+                    <button class="btn">Watch Trailer</button>
+
+                </div>
+                 <div class="c8">
+                    <img src="">
+                    <h3>Dragon</h3>
+                    <P class="r">📅 2027</P>
+                    <div class="cd">⌛ Coming soon</div>
+                    <button class="btn">Watch Trailer</button>
+
+                </div>
+                 <div class="c8">
+                    <img src="">
+                    <h3>varanasi</h3>
+                    <P class="r">📅 2027</P>
+                    <div class="cd">⌛ ComingSoon
+                        3
+                    </div>
+                    <button class="btn">Watch Trailer</button>
+
+                </div>
+            </div>
+         </div>
+         <div class="cc">
+            <h2>🎭 Cast&Crew</h2>
+            <div class="ccg">
+                <div class="c9">
+                    <img src="">
+                    <P>Ram charan </P>
+                    <p>Peddi</p>
+                    <span>Actor</span>
+                </div>
+                 <div class="c9">
+                    <img src="">
+                    <P>Jahnavi Kapoor </P>
+                    <p>AcchiYamma</p>
+                    <span>Actress</span>
+                </div>
+                 <div class="c9">
+                    <img src="" alt="">
+                    <P>Buchi Babu Sana</P>
+                    <span>Director</span>
+                </div>
+                 <div class="c9">
+                    <img src="">
+                    <P>Ar Rahman</P>
+
+                    <span>Music Director</span>
+                </div>
+            </div>
+         </div>
+         <div class="sp">
+            <h2>💳 Subscription Plan</h2>
+            <div class="pg">
+                <div class="pc">
+                    <h3> 🟢 Basic Plan</h3>
+                    <p class="price">$19 / month</p>
+                    <ul>
+                        <li>✔️ 720p Hd</li>
+                        <li>✔️ 1 Device</li>
+                        <li>✔️ ADS supported</li>
+                        <li>✔️ Mobile + laptop</li>
+                    </ul>
+                </div>
+                 <div class="pc">
+                    <h3>🔵  Standard Plan</h3>
+                    <p class="price">$29 / month</p>
+                    <ul>
+                        <li>✔️ 1080p FHd</li>
+                        <li>✔️2 Device</li>
+                        <li>✔️ AD Free</li>
+                        <li>✔️ Tv support</li>
+                    </ul>
+                </div>
+                 <div class="pc p">
+                    <h3>🟣  premium Plan</h3>
+                    <p class="price">$49 / month</p>
+                    <ul>
+                        <li>✔️ 4K UHd</li>
+                        <li>✔️ 4 Device</li>
+                        <li>✔️ Dolby Atmos</li>
+                        <li>✔️ Ad free + offline download</li>
+                    </ul>
+                    <button>Choose Plan</button>
+                </div>
+            </div>
+         </div>
+         <div class="tt">
+            <h2> Testimonials</h2>
+                <div class="ttc">
+                    <div class="tc">
+                        <img src="" alt="">
+                        <h3>Kumar</h3>
+                        <div class="s">⭐⭐⭐⭐⭐</div>
+                        <p> Best Movie Website. Clean Ui and Smooth Experiancee</p>
+                    </div>
+                    <div class="tc">
+                        <img src="" alt="">
+                        <h3>Durga</h3>
+                        <div class="s">⭐⭐⭐⭐⭐</div>
+                        <p> Excellent collection of Movies</p>
+                    </div><div class="tc">
+                        <img src="" alt="">
+                        <h3>Prasad</h3>
+                        <div class="s">⭐⭐⭐⭐⭐</div>
+                        <p>Love the Reccendations</p>
+                    </div><div class="tc">
+                        <img src="" alt="">
+                        <h3>Sai</h3>
+                        <div class="s">⭐⭐⭐⭐⭐</div>
+                        <p> very respinsive design</p>
+                    </div>
+                </div>
+            
+         </div>
+         <footer class="footer">
+            <div class="fc">
+                <div class="fl">
+                   <h2> Movie Vault</h2>
+                   <p> Your Ultimate destination for Movies and Tv Shows</p>
+                </div>
+                <div class="fcl">
+                    <h3>QUick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Movies</a></li>
+                         <li><a href="#">TV SHows</a></li>
+                         <li><a href="#">My List</a>li>
+                         
+                    </ul>
+                </div>
+                <div class="fcl">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a Href="#">Terms Of Use</a></li>
+                        <li><a href="#">Privacy  Policy</a></li>
+                    </ul>
+                </div>
+             <div class="fcs">
+                    <h3>Follow us </h3>
+                    <div class="sc">
+                        <a href="#">📘</a>
+                        <a href="#">🐦</a>
+                        <a Href="#">📸</a>
+                        <a href="#">▶️</a>
+                    </div>
+             </div>
+                
+            </div>
+            <div class="fb">
+                <p>© 20226 MovieVault. All Rights Reserved.</p>
+            </div>
+            
+         </footer>
+
+    </body>
+</html>
